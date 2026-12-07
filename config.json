@@ -1,0 +1,64 @@
+{
+  "camera": {
+    "source": "simulator",
+    "simulator": {
+      "rollers": 24,
+      "pitch_px": 70,
+      "speed_px_s": 420.0,
+      "wobble_pct": 1.0,
+      "fps": 60.0
+    },
+    "aravis_device_id": "",
+    "exposure_us": null,
+    "gain": null,
+    "opencv_index": 0,
+    "opencv_width": 0,
+    "opencv_height": 0,
+    "file_path": ""
+  },
+  "detector": {
+    "line": [
+      [
+        0.5,
+        0.1
+      ],
+      [
+        0.5,
+        0.9
+      ]
+    ],
+    "band_px": 6,
+    "h_low": 18,
+    "h_high": 38,
+    "s_min": 90,
+    "v_min": 90,
+    "on_pct": 10.0,
+    "off_pct": 3.0,
+    "holdoff_ms": 500
+  },
+  "cycle": {
+    "tolerance_pct": 2.0,
+    "average_n": 10,
+    "nominal_s": 0.0
+  },
+  "plc": {
+    "mode": "simulator",
+    "ip": "192.168.1.88",
+    "port": 502,
+    "unit_id": 1,
+    "output_coil": "",
+    "output_enabled": false,
+    "output_mode": "pulse",
+    "pulse_ms": 200,
+    "high_v": 24.0,
+    "analog": {
+      "enabled": false,
+      "address": 0,
+      "kind": "holding",
+      "raw_min": 0.0,
+      "raw_max": 32000.0,
+      "v_min": 0.0,
+      "v_max": 10.0
+    }
+  }
+}
